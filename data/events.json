@@ -72,7 +72,7 @@
     "summary": "Annual regional symposium gathering hardware vendors, compiler engineers, and quantum algorithm researchers across the Asia-Pacific corridor."
   },
   {
-    "id": "rss-270794",
+    "id": "rss-268269",
     "title": "The quantum window is open, but most Singapore companies could miss it - The Business Times",
     "date": "2026-05-16",
     "endDate": "2026-05-16",
@@ -84,7 +84,7 @@
     "summary": "The quantum window is open, but most Singapore companies could miss it  The Business Times"
   },
   {
-    "id": "rss-818740",
+    "id": "rss-945484",
     "title": "The control problem: Making quantum computing work | Innovation and Entrepreneurship | NTU Singapore - Nanyang",
     "date": "2026-07-20",
     "endDate": "2026-07-20",
@@ -96,7 +96,7 @@
     "summary": "The control problem: Making quantum computing work | Innovation and Entrepreneurship | NTU Singapore  Nanyang Technological University - NTU Singapore"
   },
   {
-    "id": "rss-913202",
+    "id": "rss-086896",
     "title": "DIS and DSTA Collaborate with IBM to Explore Quantum Computing for Mission Planning, Logistics Optimisation - ",
     "date": "2026-07-21",
     "endDate": "2026-07-21",
@@ -108,7 +108,7 @@
     "summary": "DIS and DSTA Collaborate with IBM to Explore Quantum Computing for Mission Planning, Logistics Optimisation  MINDEF Singapore"
   },
   {
-    "id": "rss-894736",
+    "id": "rss-581435",
     "title": "SAF explores quantum computing for mission, logistics planning - The Straits Times",
     "date": "2026-07-21",
     "endDate": "2026-07-21",
@@ -120,135 +120,135 @@
     "summary": "SAF explores quantum computing for mission, logistics planning  The Straits Times"
   },
   {
-    "id": "rss-702968",
-    "title": "Universal Quantum to establish first R&D Competency Centre outside Europe in Singapore - Singapore Economic De",
-    "date": "2026-11-12",
-    "endDate": "2026-11-12",
-    "location": "Global / Hybrid Feed",
-    "category": "All Domains",
-    "organizer": "Singapore Economic Development Board (EDB)",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHFhcTRxeHVQTFN5RjN6S1ZpOGlLN0VCdGsxMktGVWZqbk9nVDB1ZHZSUzZvNl83VTNYMDk2LVNZR0g2bnNKV2NkSlpNTVRnQ2JJYTBocmw1aTJYd0Y4TmdhXzZOQVdkU1gxY2lxWlBGZFpZVFBfZ210SzNaUHVQUlh4UVREQ3ZSd2R2di1IVHRueXZwYWFRaXJlaklDN3FGSnBrMkYwTUVWVlh0dlo0NHc4TFhCU3BBdTc5dHZUWUt0Zk5jUDRhbQ?oc=5",
-    "badge": "Global Wire",
-    "summary": "Universal Quantum to establish first R&D Competency Centre outside Europe in Singapore  Singapore Economic Development Board (EDB)"
-  },
-  {
-    "id": "rss-547878",
-    "title": "AMD to invest in PsiQuantum to advance quantum computing infrastructure - CNA",
-    "date": "2026-11-12",
-    "endDate": "2026-11-12",
-    "location": "Global / Hybrid Feed",
-    "category": "All Domains",
-    "organizer": "CNA",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUw3NFpWd05uZXY1WTFKd0hnQnR5SUtTVVAzY1FvZmpqUGxUZmNzOUZCZEZ4dEJjQU9tNnBhTTJib2R2QUVuZlhrMF82azJOYVV3eVJvb0ZYTE5yaUV4eUxNMldlZTFYdFhhVXZkR2ExWlZRSTRobEM5Z1UxakdlNmM3X2p5c2xfUTFJbmNROWZxZkFkRDVaajljSHB6OWZid3RITjQ3RHNzdjROaU51SXlzQXU?oc=5",
-    "badge": "Global Wire",
-    "summary": "AMD to invest in PsiQuantum to advance quantum computing infrastructure  CNA"
-  },
-  {
-    "id": "rss-243703",
-    "title": "NEC and IBM Japan Demonstrate PQC and QKD Method for Quantum-Safe Communication: Press Releases - NEC",
-    "date": "2026-11-16",
-    "endDate": "2026-11-16",
-    "location": "Global / Hybrid Feed",
-    "category": "Post-Quantum Security (PQC)",
-    "organizer": "NEC",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tS1JWcFV2YkNjVXRPUDNxOVBGSG9lRnA0NWRFRlFjRm1vRzk3Qmt0QzRISl9oWGhtVEVObU0xb201c3NoOWprQ2RLVjRabl9kc2REeXA1TzhjS19wSnFtMHpmOXZhRFE1QnJz?oc=5",
-    "badge": "Security Wire",
-    "summary": "NEC and IBM Japan Demonstrate PQC and QKD Method for Quantum-Safe Communication: Press Releases  NEC"
-  },
-  {
-    "id": "rss-376673",
-    "title": "SFA gives fintechs 12 months to start quantum fixes - Singapore Business Review",
-    "date": "2026-11-19",
-    "endDate": "2026-11-19",
-    "location": "Global / Hybrid Feed",
-    "category": "Fintech & Risk",
-    "organizer": "Singapore Business Review",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzFXMDJPYXktcFVscGliazJOMnlEZmhVbFpZUkNPdW1rbzQ2UXQyUnlrQksxRHNfR3JsSmFJUGUxVnFxenh5SG9fcVdidUZ3bEhPV2FnZ3d3bjRHMURYT3VlQmxwWWphblZiYUhBZkdnNjRWUkVhZHcydmo4RmFfckpSTkhpVXV3WVZvcTdjdW0wVHhhejRDTjRqSQ?oc=5",
-    "badge": "Global Wire",
-    "summary": "SFA gives fintechs 12 months to start quantum fixes  Singapore Business Review"
-  },
-  {
-    "id": "rss-448751",
-    "title": "Mastercard Launches Quantum Advisory Service for Financial Firms - Fintech Singapore",
-    "date": "2026-11-20",
-    "endDate": "2026-11-20",
-    "location": "Global / Hybrid Feed",
-    "category": "Fintech & Risk",
-    "organizer": "Fintech Singapore",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wWXowSk5Wd2NkQW50VnFSQkIyeHBmbTZMbTdkQ0k5REF0R3ByU0d0ZGFqbEVid09FMGY0NGVHOFBZc1RmN2NDczREb2RBcFRUbUIybGh3cVBtQk9EMTVuNTdhazhFVG1BejhIa0RCM0ZFc0F1bGhF?oc=5",
-    "badge": "Global Wire",
-    "summary": "Mastercard Launches Quantum Advisory Service for Financial Firms  Fintech Singapore"
-  },
-  {
-    "id": "rss-247093",
-    "title": "Boost Post-Quantum Cryptography Performance Today on Intel Platforms - Intel",
-    "date": "2026-11-20",
-    "endDate": "2026-11-20",
-    "location": "Global / Hybrid Feed",
-    "category": "Post-Quantum Security (PQC)",
-    "organizer": "Intel",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNG9NQ2RpRXhIbTJ4Sm9PSHJrQlQtT2dKdDNDdlpZempKT0duSlRqWm1DYWktRU5NMHlvNGNZeUw3eWFBMEVnYWZPLXJEUWxYLVBidW94bjJ0N25UVU5YSHZiSGdxczROUmdBYnlnMWE0cUpqdTZvNkI4VVprejh5ZURBejZYN3NFSlFxa2U4b2dReExEZFZKOTh4TmpVNHBw?oc=5",
-    "badge": "Security Wire",
-    "summary": "Boost Post-Quantum Cryptography Performance Today on Intel Platforms  Intel"
-  },
-  {
-    "id": "rss-834501",
-    "title": "Singapore advances tokenised bills, agentic AI and quantum computing - FinanceAsia",
-    "date": "2026-11-21",
-    "endDate": "2026-11-21",
-    "location": "Global / Hybrid Feed",
-    "category": "Fintech & Risk",
-    "organizer": "FinanceAsia",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWw2Y1FnRndzM2JOcENkZ0xXaDJiZ3A5OUxHV0JqQUt4U0tXWFZCbG1YYnNNLXBaeE9rMFZBSzVzSDRPaGFoLTNPT3JJSDA3aldkSjk5QVdjVmtmRGRQZzFlSUstcVAwM3p1a1VPM3VkTXhJTEdLTXlUUWI0RnJhb2g3NHVKbUdya0VUa3BfRER4YTd0YVpFbnNkNFNBM0dpS2gybzcwdnl6V2cyV0E4?oc=5",
-    "badge": "Global Wire",
-    "summary": "Singapore advances tokenised bills, agentic AI and quantum computing  FinanceAsia"
-  },
-  {
-    "id": "rss-244200",
-    "title": "SK Broadband to Build Hybrid QKD and Post-Quantum Test Network Linking South Korea and Singapore on SJC2 Subse",
-    "date": "2026-11-21",
-    "endDate": "2026-11-21",
+    "id": "rss-812598",
+    "title": "Quantinuum to Partner with the Singapore Institute of Technology to Help Develop Singapore’s Future Quantum Wo",
+    "date": "2026-08-15",
+    "endDate": "2026-08-15",
     "location": "Global / Hybrid Feed",
     "category": "Maritime & Logistics",
     "organizer": "Quantum Computing Report",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWDV1OWhYalF2cFNQd2lfV2NtRERhTFktY2dDbGlfRHZ0Unp1WjNfOE5CT1g1UnNna0hDVXdRTGhnd3R1c3RiZTlDZnhyVTN6NWVOVVlSQWhOZU41TUZWci15SU1Ld2M1UU1XM1hsa0tHQjJ4Mjd3N3JXS1duaG16c0VPRHBVNUZoZ0JnZkt5d2ZwQlNVRXRDZnBpSTBaYTd2VWNXempjNnlDT3E4MWlHdUEtRmdyNmR0TFk2ZVFKdXZMb3g1NnhNaEN4TDlYVS1heFdOS3pnTm9vMV8yQ291M1lQbVA1MU5P0gHuAUFVX3lxTE80OHlYUERHbGNPZ3N4aEpic0ZmNEVNdU82a2ZPbkVtUmJZYzVsWG9qdnk5a3FwbkJrWjhYQkNITFhGRzNtVGZrTzd4VTVQcDZ4aUhzZjVQZ1pBRmVGb0RJcnFtdnFadTBHQTZ4RnRzTFhKUEhWcmV6NUR2MDdYTmJ3RERSbk9HN2RaNjJybF90VnI0aEJXNVBic2E0V3V4SFhUNzBBWUtrMGRWYWhEUlRUNnhuTC12M2VUM0RUMDdoaHNtNkhNRmwwZlB5M1FTSFM2WUtOeG1ZMURyZGZyN29STGFZcVB6dk9pY2x6UUE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOTFJdGVPdmQwbjNlZE1NTDBBV2hWaVVCbXZvYkNnY1NnNTQ4S253TEtWanBKODM1V0RSdjZNRGRxQld5Z3YxU1JyVzRRbWFTT2ZzS1R2OWgxVTRjYm9YR0U3NXcwMl8xcVlxdnhtdkxCQW4xVmUyN1kwZGZMT2NBdDBpSnZwdGZ5TEtTZ1NWa0ZFS0t3cVJqZW9fc0s1Z0F0RHZXeU44WlBGYmxZZ2tlNmpnaHpPUTFBbHJRZEt0c3BpbWNvTUEtb0YzNEQyTDBQM2hRRXlPVk1EOTkwcUZXc3J5UlBlY2_SAewBQVVfeXFMT1FCY2V0YU11QVpXTk12ODlIeTN1M0hIb0d5MkF0a0NXWkJsaW1sakNTbmNOcXVEVjdtZDJ2M2ZOWVpHTDBJLVZjR25wT0NmeV9CSlFVYl9tRnVXeTU1dzVldldGNWVkMno2SjZMMThZV0ppTkJWSGo3djRrMkJYWERIV240RlIxejBpU0lXUlI2dFBEeGxrUDdRdGI3ZE1ZX2UxWTBVaEw1bVFUU1h3eWtpdTVxdnV5ZHRSYVNMU0xiZS1JOXBwQUdTbE5vNjBoMFRjYW53ZGRkVTJfOVFWZ1N5N3BBVV9rSnZqNC0?oc=5",
     "badge": "Global Wire",
-    "summary": "SK Broadband to Build Hybrid QKD and Post-Quantum Test Network Linking South Korea and Singapore on SJC2 Subsea Cable  Quantum Computing Report"
+    "summary": "Quantinuum to Partner with the Singapore Institute of Technology to Help Develop Singapore’s Future Quantum Workforce  Quantum Computing Report"
   },
   {
-    "id": "rss-327253",
-    "title": "RAILGUN Community Account Touts Post-Quantum Prototype - The Defiant",
-    "date": "2026-11-22",
-    "endDate": "2026-11-22",
+    "id": "rss-303463",
+    "title": "When quantum meets AI: NUS brings together international experts to turn frontier technologies into real-world",
+    "date": "2026-09-24",
+    "endDate": "2026-09-24",
     "location": "Global / Hybrid Feed",
-    "category": "Post-Quantum Security (PQC)",
-    "organizer": "The Defiant",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmNtZ0k3U0x1VGJ6bWp1bjA2b2k5aEx6NzhzdnJ1N05veUg5MGdUdW5KZU13ZlM0NjJtTDMyZExaQldRSjcxTG5KbERZcG5sT2VsTzhsQVh4blJXLVFTVXg1U2dTMGpIdkxhdmxQR0JHck8wUFpVM1UyTWVmYWFzSngzNXpQTmVFXzNTQUxDQWZOWEVx?oc=5",
-    "badge": "Security Wire",
-    "summary": "RAILGUN Community Account Touts Post-Quantum Prototype  The Defiant"
+    "category": "All Domains",
+    "organizer": "NUS - National University of Singapore",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlpTSWpTNzF2M0lSZDNfMXNWa1JFRXlpR0pfU0hoSVB2a2l4c1BQOUZBMW5QOWR6VkV5R184UG9xUXhSLXUzbU5XQ19vRW9MMERONVBOSkc4YUVDYXM3QnQ0c2lXYnRBc0hVWURRY3lqWGktcTdtSmQ3WG9BWHNDSHRsQ1g5c1NMZmRxMHZ2N2V3bzJfTXVYbFlJZlFpdnJKRkZsYnBhckd5M2tsU3N1QzFVNDJvYlVnb294T3FaUVlPYUpHbGZ0Z3dlSDdQSGlDRWlnd1pEaWxMY1lm?oc=5",
+    "badge": "Global Wire",
+    "summary": "When quantum meets AI: NUS brings together international experts to turn frontier technologies into real-world solutions  NUS - National University of Singapore"
   },
   {
-    "id": "rss-955189",
-    "title": "Ethlabs Forms Working Group to Promote Post-Quantum Adoption in Wallets and L2s - TradingView",
+    "id": "rss-251464",
+    "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world - ethereum.org",
     "date": "2026-11-23",
     "endDate": "2026-11-23",
     "location": "Global / Hybrid Feed",
     "category": "Post-Quantum Security (PQC)",
-    "organizer": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSVVCTFMtQzF4YmhPd29OV1BYWE5tX2NQZTJLN1JZR1FCSjhmbVhhamFRNnNpRzhMVXl1dnZUNkp6dHNnazVDMF91cVZtb3RiTEFpMl95U2oteVZwdmx1cTBfU1otVUlGUDFjUkF2THhFYkw4cXEwYVF5NWFFcXJGTVJLLW5TQ2dmdS1ES2lBeE82dWl6UHExYTc1dDFGT2tuTFpTSmhudW4wOU1scGY2ZUNVN0NxX0pURWJKeG9mcWxEdWRKZ3dFczNTblJJcVB1em55cTB0dTgzdw?oc=5",
+    "organizer": "ethereum.org",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTm5WenFYZld0MUQ4c0pZV1lReDZURzVWbEs4aFpUcWg4Z0ZTbGNnOGxVMTJQd3o4RmVwTk05MkJFeUp6MVVQX09MQUdIRFpzT2VOY1Fn?oc=5",
     "badge": "Security Wire",
-    "summary": "Ethlabs Forms Working Group to Promote Post-Quantum Adoption in Wallets and L2s  TradingView"
+    "summary": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world  ethereum.org"
   },
   {
-    "id": "rss-743211",
-    "title": "SAIHM Rewrites AI Agent Memory Rules With Post-Quantum Cryptography and Semantic Recall + Video - Howl.Link",
-    "date": "2026-11-23",
-    "endDate": "2026-11-23",
+    "id": "rss-332529",
+    "title": "EU plans 50-bn-euro investment in AI, quantum computing - Yahoo News Singapore",
+    "date": "2026-11-25",
+    "endDate": "2026-11-25",
+    "location": "Global / Hybrid Feed",
+    "category": "All Domains",
+    "organizer": "Yahoo News Singapore",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rVjNYU3oxOXFGUC00TVN5RENMUEJaNFR6cktTSk9sUUt1WGR3NndKZnhkZzI5ZktTSUwxdVFUbzVIZlBySlJ1Wkc2YzJ2WGFCVEtsMEt6cnZmcTJ3VjJPQ1I4clFuUzRRMFMzb0FYd0JoQQ?oc=5",
+    "badge": "Global Wire",
+    "summary": "EU plans 50-bn-euro investment in AI, quantum computing  Yahoo News Singapore"
+  },
+  {
+    "id": "rss-494886",
+    "title": "Ethereum Foundation selects Keccak-256 for post-quantum cryptography push - FXStreet",
+    "date": "2026-11-25",
+    "endDate": "2026-11-25",
     "location": "Global / Hybrid Feed",
     "category": "Post-Quantum Security (PQC)",
-    "organizer": "Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81cTVfTWtJaDVlZUtxRnR5ZTF1Q1NWYmFvVkdqWGI5X2ZhdkZXVUpNZGtaN0k2TXlIYmlF?oc=5",
+    "organizer": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOVFRR1ZtZlNUWUZBU2pXeTU3YTlteWpEX2JpaHU2cW5mLVBYaEJBcF91cUFmWWNhMldNZGJybnM0bjNFSHpQWVpGajlVN21mUnEtSnI0V0RqQUVDRFRNTzhJWHQwM1FRU05nZVR2Z25WVzBFWmdFZzFoSXZ2UnlNelR4TS1VRjROOGl5dTJjSXJ1dDNPUGtuTFFuUk1fQ1JybTUxa05zUGdfb3FxTk5iaDE4d0tLOTRwT0F6cy1VNnVYSXhsRV83a2tYTDl0dw?oc=5",
     "badge": "Security Wire",
-    "summary": "SAIHM Rewrites AI Agent Memory Rules With Post-Quantum Cryptography and Semantic Recall + Video  Howl.Link"
+    "summary": "Ethereum Foundation selects Keccak-256 for post-quantum cryptography push  FXStreet"
+  },
+  {
+    "id": "rss-509263",
+    "title": "Singapore’s Financial Sector Must Prepare for Quantum Threat Now - Fintech Singapore",
+    "date": "2026-11-26",
+    "endDate": "2026-11-26",
+    "location": "Global / Hybrid Feed",
+    "category": "Fintech & Risk",
+    "organizer": "Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzJydlM5ZWZOdi1Cem5mQk9UMUxaSmVFbEhidGR4NkIyODdRVWU3V0htcXJQempVV2NLRThhcVo2N3lFNDA0dE5PVkY1cmpHNTRraXVzdkU3eEhkdDNod3BINDVVYmtHMTFETV9MSnF6Y0EtbC1LNGxlR1B4cVNUM3h2ZUlQMV9aVlVpRjdjM3Z1aHdmM3NRb21iMXpfNmhfUkNsZll3?oc=5",
+    "badge": "Global Wire",
+    "summary": "Singapore’s Financial Sector Must Prepare for Quantum Threat Now  Fintech Singapore"
+  },
+  {
+    "id": "rss-987867",
+    "title": "Global Investors to Explore Australia’s Quantum Industry at 2027 Conference - The Quantum Insider",
+    "date": "2026-11-26",
+    "endDate": "2026-11-26",
+    "location": "Global / Hybrid Feed",
+    "category": "All Domains",
+    "organizer": "The Quantum Insider",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm9PQzJtanFtZXBwZTNTeF81TXdHVUFDTzBEYS1xcDYtekFYblZNYTZuV3pWTTI3LXVTaTVEWjVmRWtORkZhM0J4b2dZd29vdnA2UTBOdk4td1lzRlFRRFVWWXU0YW5EallOM0dxZHVFOHJVWElhdGZFcGRCQmV6WDVFdjVKbTU0b21WUjVET2Exdml2SHdVQTN2b1NtQ2NRX0x1aDlzMmRYQjYzR0E?oc=5",
+    "badge": "Global Wire",
+    "summary": "Global Investors to Explore Australia’s Quantum Industry at 2027 Conference  The Quantum Insider"
+  },
+  {
+    "id": "rss-003863",
+    "title": "Ciena, LuxQuanta demonstrate quantum-safe security across mixed networks - SDxCentral",
+    "date": "2026-11-26",
+    "endDate": "2026-11-26",
+    "location": "Global / Hybrid Feed",
+    "category": "Post-Quantum Security (PQC)",
+    "organizer": "SDxCentral",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVdfQkNjNWhSakRXd2FUZENxWi14YXJKWk90dGtGM0lCRXdBMnk0SDEtNUZ3WlZHa2lxTkdJNTBOT0VzQUZEb2VRUlYzajNlMTlPek56VkVGRmtZbFQ2TGs5QlF3bXE0MU9pcVM0SUFSOFh2RjhqV2Y4Z1hKc2RORm12UGZGRlhTWjZhOXhpQWZScGdoOHdoT2VFZW1pN01jWjNBOXNxYw?oc=5",
+    "badge": "Security Wire",
+    "summary": "Ciena, LuxQuanta demonstrate quantum-safe security across mixed networks  SDxCentral"
+  },
+  {
+    "id": "rss-249027",
+    "title": "EU proposes Quantum Act to strengthen industrial capabilities, secure supply chains, advance post-quantum read",
+    "date": "2026-11-26",
+    "endDate": "2026-11-26",
+    "location": "Global / Hybrid Feed",
+    "category": "Maritime & Logistics",
+    "organizer": "Industrial Cyber",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRUxGT0dmYS1qWjVSa1dwNVJMSFZ6YkljYkNYaUZZd2hrLWtaYlVvMHRkWTc3WjM4TzJVUGQycTRkSndrYW5iWW9PZ1p5Um5DQ0FMU0JpdjJqMVpZQ243ZTVlZWRMNEhBTG9qME0xRFF1MHJqNkc1V3pCUThvNXg3SXNDeDBqVU5ZUjh1c3piZ1VpUUlreUlhRzRVeXNhcHRWWE5yWThFZkJXclBOamZseGJ2VjV5T3E1TzMzMFdxejlLY2piM1A5SnprM1RrQ2huUV93SG5yZk5aQ2FQZXZjRmpVR0ZQY3Z2MnJ6Rk9LcDNCMzBNcXRqTjFYczVtbEcxOUtFcG5yNm8?oc=5",
+    "badge": "Security Wire",
+    "summary": "EU proposes Quantum Act to strengthen industrial capabilities, secure supply chains, advance post-quantum readiness  Industrial Cyber"
+  },
+  {
+    "id": "rss-230294",
+    "title": "Singapore businesses explore quantum computing's potential beyond cybersecurity - CNA",
+    "date": "2026-11-27",
+    "endDate": "2026-11-27",
+    "location": "Global / Hybrid Feed",
+    "category": "All Domains",
+    "organizer": "CNA",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzA0dTZXdUpYZkpFVEN2ZXRKTE5GNGJ4OTljQ2p6YXY1RGhDWHY0WXlFbmZMVlp5Nm01cGUwTlp1VWRjQUdYVDYwVXF4ZUhPaDFWLTBrM0pxcWk5Wmw0Z2ptNE0zQU9YNC1ZTGk1cExocVg2SzhZUjFNcFZhN2xaR1NLUWdlZ2x1SUIzbDhIUngydUdqaUNUUDBMNERrVFBQbWdXcmE4eEttTTA?oc=5",
+    "badge": "Global Wire",
+    "summary": "Singapore businesses explore quantum computing's potential beyond cybersecurity  CNA"
+  },
+  {
+    "id": "rss-705189",
+    "title": "India Lags on Quantum-Safe Encryption as Q Day Draws Closer - Industry Odisha",
+    "date": "2026-11-29",
+    "endDate": "2026-11-29",
+    "location": "Global / Hybrid Feed",
+    "category": "Post-Quantum Security (PQC)",
+    "organizer": "Industry Odisha",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSU04WWZkc29kUmVsdV9BQ0dHVFpfdl9tWGZHTnZNRkw1UDVabXpGSnhSUGZ2NHFxZGFBMnd4RXpwd2RSMzFvLWJLOXdLcWRKT0RncVVWUHFlMW5ZRjhoVWlzMmpKbU9mYXc0VlN5eEJwRFZVSGZNMmZrS0tfUTBwSVBYb0JSOFhycWl0ZzlDMzNIMzBWWnBOMTJPc1ZNaThrZnY4?oc=5",
+    "badge": "Security Wire",
+    "summary": "India Lags on Quantum-Safe Encryption as Q Day Draws Closer  Industry Odisha"
   }
 ]
